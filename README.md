@@ -1,16 +1,90 @@
-# React + Vite
+# 💸 Expense Tracker Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Expense Tracker application built using React that helps users manage income and expenses with interactive analytics and a clean dashboard UI.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* ➕ Add transactions
+* 🗑 Delete transactions
+* 💰 Real-time balance calculation
+* 📊 Income vs Expense Pie Chart
+* 📉 Expense Analytics Graph
+* 🔍 Search transactions
+* 🏷 Expense Categories
+* 📅 Transaction dates
+* 🌙 Dark Mode
+* 🧾 Export expense report as CSV
+* 💾 Local Storage support
+* 🎨 Responsive modern UI
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠 Technologies Used
 
-## Expanding the ESLint configuration
+* React.js
+* JavaScript (ES6)
+* CSS3
+* Recharts
+* React Hooks (`useState`, `useEffect`)
+* Local Storage API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📂 Project Structure
+
+```text
+expense_tracker/
+│
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│
+├── public/
+├── package.json
+└── README.md
+```
+
+---
+
+## ▶ Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open:
+
+```text
+http://localhost:5173
+```
+
+---
+
+## 🎯 Learning Outcomes
+
+* State Management using React Hooks
+* Data Visualization
+* Local Storage Integration
+* Dashboard UI Design
+* Component-based Development
+
+---
+
+## 📸 Screenshots
+
+<img width="1915" height="885" alt="image" src="https://github.com/user-attachments/assets/2b916bd3-a354-4fdc-9cfc-b546d5907ed3" />
+<img width="1915" height="880" alt="image" src="https://github.com/user-attachments/assets/42d8e02e-0980-4523-b7b3-2924a3a7bc17" />
+<img width="657" height="856" alt="image" src="https://github.com/user-attachments/assets/0d141be2-fa45-46e8-bc2b-ab2c355c14bb" />
+<img width="1915" height="1008" alt="image" src="https://github.com/user-attachments/assets/90ae072a-a266-4bf5-bc48-318e9407c91d" />
+
+
+
+
+
+---
+
+## 👩‍💻 Author
+
+Anusha
